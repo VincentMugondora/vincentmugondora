@@ -1,67 +1,117 @@
+<div align="left">
+
 # Vincent Mugondora
 
-**Software Engineer • AI Systems Builder • Technology Educator** | Zimbabwe 🇿🇼
+**Software Engineer • AI Systems Builder • Technology Educator** — Harare, Zimbabwe
 
-I build practical, resilient software and conversational AI products designed for real-world infrastructure constraints across Africa. Currently leading engineering on **Hustlr**, running **Zimnovate**, and mentoring aspiring software engineers as Hub Lead at **Uncommon.org**.
+[![Website](https://img.shields.io/badge/vincentmugondora.com-111827?style=flat-square&logo=safari&logoColor=white)](https://vincentmugondora.com)
+[![Hustlr](https://img.shields.io/badge/hustlr.chat-059669?style=flat-square&logo=whatsapp&logoColor=white)](https://hustlr.chat)
+[![Zimnovate](https://img.shields.io/badge/zimnovate.co.zw-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://zimnovate.co.zw)
+[![Email](https://img.shields.io/badge/hello@vincentmugondora.com-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@vincentmugondora.com)
 
-- 🔭 **Building:** [Hustlr](https://hustlr.chat) — an AI-powered WhatsApp marketplace connecting local tradespeople with customers across English, ChiShona, and IsiNdebele
-- 🏢 **Agency:** Founder at [Zimnovate](https://zimnovate.co.zw) — delivering custom web platforms, e-commerce, and software systems
-- 👨‍🏫 **Teaching:** Hub Lead & Instructor at [Uncommon.org](https://uncommon.org) (Nyamuroro VTC Innovation Hub), teaching full-stack engineering, Python, and AI
-- 🌐 **Portfolio:** [vincentmugondora.com](https://vincentmugondora.com) | 📫 **Contact:** hello@vincentmugondora.com
-
----
-
-### 🚀 Featured Systems
-
-#### 🔥 [Hustlr](https://hustlr.chat) — Conversational AI Marketplace
-An AI-orchestrated service marketplace operating natively over WhatsApp to connect informal tradespeople (plumbers, electricians, mechanics) with local customers.
-- **Architecture:** Live LLM tool-calling (`gemini-2.5-flash`), multilingual intent routing (English, ChiShona, IsiNdebele), automated worker verification, and programmatic SEO/GEO architecture.
-- **Stack:** `FastAPI` • `Python` • `Gemini API` • `WhatsApp Cloud API` • `PostgreSQL` • `Redis` • `Astro`
-
-#### 🏫 School Management System (Zimnovate)
-A multi-tenant academic and administrative platform built for schools, featuring granular role-based access control (Admin, Teacher, Parent, Finance Clerk, Student).
-- **Architecture:** Relational schema with parent-student linking workflows, fee tracking, and offline-resilient UI patterns.
-- **Stack:** `Next.js` • `TypeScript` • `PostgreSQL` • `Supabase` • `Prisma` • `Tailwind CSS`
-
-#### 📡 SignalOS
-An AI-driven decision-intelligence platform that filters market, grant, and industry signals into actionable insights for entrepreneurs and institutions in emerging markets.
-- **Stack:** `Python` • `FastAPI` • `LLMs` • `React`
+</div>
 
 ---
 
-### 🛠 Core Engineering Stack
+### Overview
 
-**Languages & Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+I engineer practical, resilient software and conversational AI systems built for real-world infrastructure and connectivity constraints across Africa.
 
-**Frontend & Mobile**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**AI, Data & Infrastructure**
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+| Role | Organization | Focus |
+| :--- | :--- | :--- |
+| **Founder & Lead Engineer** | [Hustlr](https://hustlr.chat) | Conversational AI marketplace on WhatsApp connecting tradespeople with customers in English, ChiShona, and IsiNdebele |
+| **Founder & Principal** | [Zimnovate](https://zimnovate.co.zw) | Digital agency building multi-tenant SaaS, custom web platforms, and e-commerce systems |
+| **Hub Lead & Instructor** | [Uncommon.org](https://uncommon.org) | Leading technical instruction in full-stack engineering, Python, and AI at Nyamuroro VTC Innovation Hub |
 
 ---
 
-### 📊 GitHub Activity
+### Selected Systems
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vincentmugondora&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentmugondora&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="165" />
-</p>
+#### [Hustlr](https://hustlr.chat) — Conversational AI Marketplace
+AI-orchestrated service marketplace operating natively over WhatsApp to connect local service providers (plumbers, electricians, mechanics) with customers.
+- **Architecture:** Live LLM tool-calling (`gemini-2.5-flash`), multilingual intent routing (English, ChiShona, IsiNdebele), automated worker verification, and programmatic SEO/GEO infrastructure.
+- **Core Stack:** `Python` · `FastAPI` · `Gemini API` · `WhatsApp Cloud API` · `PostgreSQL` · `Redis` · `Astro`
+
+#### School Management System — [Zimnovate](https://zimnovate.co.zw)
+Multi-tenant academic and administrative platform built for schools with granular role-based access control across Admin, Teacher, Parent, Finance Clerk, and Student portals.
+- **Architecture:** Normalized relational schema with parent-student linking workflows, fee reconciliation, and low-bandwidth UI optimization.
+- **Core Stack:** `Next.js` · `TypeScript` · `PostgreSQL` · `Supabase` · `Prisma` · `Tailwind CSS`
+
+#### SignalOS
+AI-powered decision-intelligence platform filtering market, grant, and industry signals into structured recommendations for entrepreneurs and institutions in emerging markets.
+- **Core Stack:** `Python` · `FastAPI` · `LLMs` · `React`
+
+---
+
+### Technical Stack
+
+<table>
+  <tr>
+    <td width="180"><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=4479A1" alt="SQL" />
+      <img src="https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & APIs</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Django-18181B?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
+      <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend & Mobile</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro&logoColor=BC52EE" alt="Astro" />
+      <img src="https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI & Data</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Gemini_API-18181B?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini API" />
+      <img src="https://img.shields.io/badge/OpenAI_API-18181B?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Redis-18181B?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+      <img src="https://img.shields.io/badge/Prisma-18181B?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Cloud & DevOps</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-18181B?style=flat-square&logo=render&logoColor=46E3B7" alt="Render" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Activity
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vincentmugondora&theme=github_dark" alt="GitHub Profile Details" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vincentmugondora&theme=github_dark" alt="Top Languages" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vincentmugondora&theme=github_dark" alt="Stats" />
+    </td>
+  </tr>
+</table>
