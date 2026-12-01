@@ -2,7 +2,7 @@
 
 # Vincent Mugondora
 
-**Software Engineer • AI Systems Builder • Technology Educator** — Harare, Zimbabwe
+**Software Engineer • AI Systems Builder • Technology Educator** — Zimbabwe
 
 [![Website](https://img.shields.io/badge/vincentmugondora.com-111827?style=flat-square&logo=safari&logoColor=white)](https://vincentmugondora.com)
 [![Hustlr](https://img.shields.io/badge/hustlr.chat-059669?style=flat-square&logo=whatsapp&logoColor=white)](https://hustlr.chat)
@@ -105,13 +105,10 @@ AI-powered decision-intelligence platform filtering market, grant, and industry 
 <table>
   <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vincentmugondora&theme=github_dark" alt="GitHub Profile Details" />
+      <img src="https://streak-stats.demolab.com/?user=vincentmugondora&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
     </td>
-  </tr>
-  <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vincentmugondora&theme=github_dark" alt="Top Languages" />
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vincentmugondora&theme=github_dark" alt="Stats" />
+      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vincentmugondora&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
     </td>
   </tr>
 </table>
