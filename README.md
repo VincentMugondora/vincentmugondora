@@ -104,11 +104,16 @@ AI-powered decision-intelligence platform filtering market, grant, and industry 
 
 <table>
   <tr>
-    <td>
-      <img src="https://streak-stats.demolab.com/?user=vincentmugondora&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+    <td width="50%">
+      <img src="https://streak-stats.demolab.com/?user=vincentmugondora&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="100%" />
     </td>
-    <td>
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vincentmugondora&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+    <td width="50%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincentmugondora&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Top Languages" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vincentmugondora&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&area_color=2563eb&hide_border=true&custom_title=Daily%20Contributions%20(Last%2031%20Days)" alt="Daily Contributions Graph" width="100%" />
     </td>
   </tr>
 </table>
