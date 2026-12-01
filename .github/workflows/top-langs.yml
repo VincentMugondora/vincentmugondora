@@ -1,0 +1,27 @@
+name: Generate Top Languages
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: stats-organization/github-readme-stats-action@v1
+        with:
+          token: ${{ secrets.STATS_TOKEN }}
+          card: top-langs
+          options: username=vincentmugondora&layout=compact&langs_count=6&theme=github_dark&hide_border=true
+          path: top-langs.svg
+      - name: Commit SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add top-langs.svg
+          git diff --staged --quiet || git commit -m "chore: update top-langs.svg"
+          git push
